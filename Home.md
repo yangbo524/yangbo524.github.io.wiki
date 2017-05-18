@@ -1,89 +1,184 @@
-Wiki in box
-===
 
-我觉得管理知识碎片的最好形式就是 Wiki，因为很多时候知识总是逃不出一个相互定义的圈子，因为这是知识的本质，这也是不懂英语的人拿到了一本英英词典却无法学会英文的原因。而 Wiki 中知识的相互链接恰好十分形象的表现了这一点。
-
-扯远了哈，所以在经历过许多次的“查询 --> 忘记”的过程之后，我终于决定开始构建自己的知识体系了，那么如上所述， Wiki 便成了我的不二选择。
-
-但是，自己搭建 Wiki 总是需要各种环境支持，这倒是不难，但是琢磨起备份的方法来总是觉得头晕。因为本人手残，在服务器上误删网站的事情也屡有发生，所以就希望一个简简单单，放在 Dropbox 里的 Wiki 系统。当然，其实这个已经有很多人在做了，但是也许是我笨，一个都没能试验成功，索性自己操刀了……
-
-**Append:** 我想我是被 Chrome 给坑了，他喵的不允许 Javascript 操作本地文件。所以如果你用的是 Chrome 浏览器，那么你必须搭建一个服务器。
-
-不过好消息是：在 Windows 下搭建静态服务器的软件实在是多的一塌糊涂，且十分小巧方便，比打开一个记事本可能都要省资源，那么网盘里放一个也不算什么。
-
-Linux 下可能更简单一些，大部分系统都自带了 Python， 那么到 Wiki 根目录下运行 ```python -m SimpleHTTPServer 4000``` 然后访问 ```http://localhost:4000``` 即可。
-
-Mac 系统我不了解，求赞助一个供我研究……
-
-**如果你使用 Sublime Text 作为编辑器，那么，只需要安装  [SublimeServer](https://github.com/learning/SublimeServer) 插件便可以轻松 High 翻天。本人目前的测试工作都是在这上面进行。**
-
----
-
-## 当前版本： ##
-
-### V2.0 - 2015年11月30日 ###
-
-重新整理增强。
-
-## 使用说明： ##
-
-* 页面内容文件存放在 data 目录下，后缀为 md，因为本系统支持的是 Markdown 语法（[Markdown教程](http://wowubuntu.com/markdown/)）；
-* data 目录下支持子目录；
-* 内部链接只需要链接到页面命名，比如：`[链接到一个页面](linux:software:vim)`；
-* 命名空间深度无限，详细规则如下：
-
-> linux:software:vim
-
-对应读取文件为：
-
-> /data/linux/software/vim.md
-
-* imgs 文件夹可用来储存文章图片，也可自行安排使用其他位置；
-
-### 本地使用 ###
-
-* 站点文件可以存放在任意喜欢的位置，就如同您期望的，存放在网盘中是一个十分不错的选择。你唯一需要注意的只是保持这些文件的相对位置不变而已；
-* 如果你使用的是 Firefox 浏览器，那么直接访问 `index.html` 文件即可，十分方便；
-* 如果你使用的是 Chrome 浏览器，你需要准备一个 Http 服务器，请不要找那些大型套件，一个很小很小的 Http 服务器即可，把服务器的根目录设置到 `index.html` 文件所在目录即可，在本地使用一样爽歪；
-* 如果你使用 Sublime Text 作为编辑器，那么，只需要安装 [SublimeServer](https://github.com/learning/SublimeServer) 插件便可以轻松 High 翻天；
-
-### 在线使用 ###
-
-* 如果你有需要，也可以以上传到您的网站空间上进行展示，这不需要做任何修改，但是由于是异步读取文件内容，境外主机请慎选，否则可能页面加载时间过长；
-
-### 添加页内目录 ###
-
-因为 Wiki 单页面很容易有大量的内容，这时候就需要有页内导航，本系统支持页内目录功能。使用方法：
-
-> 在文档内任意位置的单独一个段落使用标签 `[TOC]` 即可，每页只可使用一次，如下：
-
-[TOC]
-
-### 关于语法 ###
-
-较基本语法略有增强，额外支持表格和注释。其他需求请自行使用 HTML 代码解决。
-
-## 文件结构： ##
-
-* /
-	* 	|- files			全部引用文件
-		* 	|- css			全部样式文件，包括 Bootscrap、Hightlight、自定义
-		* 	|- fonts		全部字体文件，目前主要是 Bootscrap
-		* 	|- js			全部脚本文件，包括 Bootscrap、Marked、Hightlight、toc、自定义
-	* 	|- imgs				全部文章图片
-	* 	|- data				全部文章源码
-		*	|- index.md		默认显示文档，建议用作索引
-	* 	|- index.html		唯一的页面文件，负责解读一切内容
-	* 	|- latex.html		新增的页面文件，用于解读带LaTeX公式的内容
-
-## 请支持一下 ##
-
-如果您觉得这个小程序对你有所帮助，希望您请我喝杯咖啡，让我在这寒冷的冬日里感受到一份温暖，谢谢~
-
-本人支付宝账号：**alay9999@163.com**
-
-## 技术支持： ##
-
-* [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.
-* [highlight.js](https://github.com/isagalaev/highlight.js) by [Ivan Sagalaev](https://github.com/isagalaev) 一个真心好用的代码高亮工具，支持 118 种代码高亮。爽得一塌糊涂，记得去他的官网下载，我就是傻乎乎的在 Github 下载的，然后被坑的好爽……
-* [TOC.js](https://github.com/jgallen23/toc) by [Greg Allen](https://github.com/jgallen23) 生成页内标题目录的工具，自定义性很好，只是默认设置对中文……很不友好。不过改个设置就好。
+<!DOCTYPE html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Wiki in box</title>
+		<!-- Bootstrap -->
+		<link href="files/css/bootstrap.min.css" rel="stylesheet">
+		<!-- 代码高亮样式，可以根据需求设置，files/css 文件夹内有 54 种样式可选 -->
+		<link href="files/css/monokai_sublime.css" rel="stylesheet">
+		<!-- 页面样式，可通过自定义此文件修改页面主题 -->
+		<link href="files/css/main.css" rel="stylesheet">
+		<!-- jQuery -->
+		<script src="files/js/jquery.min.js"></script>
+		<!-- Markdown 转换插件 -->
+		<script src="files/js/marked.js"></script>
+		<!-- 代码高亮插件 -->
+		<script src="files/js/highlight.js"></script>
+		<!-- TOC 自动目录 -->
+		<script src="files/js/toc.js"></script>
+		<script>
+			// 获取 get 参数的函数
+			function QueryGET(TheName){
+				var TheValue = "index";	// 设置默认显示页面
+				var urlt = window.location.href.split("?");
+				if(urlt.length > 1){
+					var clearurl = urlt[1].split("#");
+					var gets = clearurl[0].split("&");
+					for(var i=0;i<gets.length;i++){
+						var get = gets[i].split("=");
+						if(get[0] == TheName){
+							var TheValue = get[1];
+							break;
+						}
+					}
+				}
+				return TheValue;
+			}
+			// 生成代码快的行号
+			function line_code(num){
+				canvas = document.getElementById('line_num_canvas');
+				if (canvas.getContext) {
+					ctx = canvas.getContext('2d');
+				}
+				canvas.width = 70;
+				canvas.height = 28;
+				ctx.font = "16px Arial";
+				ctx.textAlign = "right";	// 设置对齐方式
+				ctx.fillStyle = "#888888";	// 设置填充颜色
+				ctx.fillText(num, 65, 21);	// 设置字体内容，以及在画布上的位置
+				var image = new Image();	// 返回图像
+				return canvas.toDataURL("image/png");
+			}
+			// 调整元素尺寸函数
+			function resize_dom(){
+				tb_width = $("#content").width() + 70;
+				$("#toc-box").css("width",tb_width);
+				t_height = $("#toc").height();
+				if(t_height > (($(window).height()*0.8)-10)){
+					$("#toc").css("height",(($(window).height()*0.8)-10));
+				}else{
+					$("#toc").css("height","auto");
+				}
+			}
+			// 主体函数
+			$(document).ready(function(){
+				hljs.initHighlightingOnLoad();	// 加载代码高亮库
+				marked.setOptions({	// 设置 Markdown 转换时代码高亮函数
+					highlight: function (code,lang) {
+						return hljs.highlightAuto(code).value;
+					}
+				});
+				var renderer = new marked.Renderer();
+				renderer.image = function(href, title, text){	// 设置 Markdown 转换时图片的代码
+					return '<div class="img-box"><img src="'+href+'" alt="'+text+'" /></div>';
+				};
+				renderer.link = function(href, title, text){	// 设置 Markdown 转换时链接的代码
+					var reg = new RegExp("^[\\w\\-\\:]+$");	// 验证命名域
+					if(reg.test(href)){
+						return '<a href="index.html?name='+href+'" title="'+text+'">'+text+'</a>';
+					}else if(title == "def"){
+						return '<a  data-toggle="tooltip" data-placement="top" title="'+href+'">['+text+']</a>';
+					}else{
+						return '<a href="'+href+'" target="_blank title="'+text+'">'+text+'</a>';
+					}
+				};
+				// 分析地址，获取源文件地址
+				var dirurl="data";	// 设定源文件目录
+				var name = QueryGET("name");
+				var subnames = name.split(":");
+				for(i in subnames){
+					dirurl += "/" +subnames[i];
+				};
+				fileurl = dirurl + ".md";
+				// 请求 Markdown 文件
+				$.ajax({
+					url:fileurl,
+					async:true,
+					dataType:"text",
+					error:function(){
+						$("#content").html('<h3>该页面可能还不存在哦～</h3><p>不信可以<a href="'+window.location.href+'">刷新</a>试一下~</p>');
+					},
+					success:function(markdownString){
+						// 将转换好的内容写入页面
+						$("#content").html(function(){
+							return marked(markdownString,{ renderer: renderer,gfm: true,tables: true,breaks: false,pedantic: false,sanitize: false,smartLists: true,smartypants: false }).replace(/<p>\[TOC]<\/p>/i,'<div id="toc-box"><div class="menu"></div><div id="toc"></div></div>').replace(/<p><div/ig,'<div').replace(/<\/div><\/p>/ig,'</div>');
+						});
+						// 代码高亮加行号
+						$('pre code').each(function(){
+							var thecode = $(this).html().split('\n');
+							var code = "";
+							for(k in thecode){
+								if(Number(k) != (thecode.length-1)){
+									code +='<div class="code-line"><div class="line-num" style="background:url('+line_code(Number(k)+1)+') top right no-repeat;"></div>'+thecode[k]+'</div>';
+								}
+							}
+							$(this).html(code);
+						});
+						$('[data-toggle="tooltip"]').tooltip();	//对引用的链接启用工具提示
+						// 设置页面标题
+						pagetitle=$("#content").find(":header:first").text();
+						if(pagetitle != ""){
+							$("title").text(pagetitle + " - " + $("#header h1").text());
+						}
+						// 增加目录
+						$('#toc').toc({
+							'selectors': 'h1,h2,h3', //elements to use as headings
+							'container': '#content', //element to find all selectors in
+							'anchorName': function(i, heading, prefix) { //custom function for anchor name
+								return prefix+i;
+							},
+							'headerText': function(i, heading, $heading) { //custom function building the header-item text
+								return $heading.text();
+							}
+						});
+						// 添加目录按钮内容
+						$("#toc-box .menu").html('<span class="glyphicon glyphicon-list" aria-hidden="true"></span>');
+						// 调整元素尺寸
+						resize_dom();
+						$(window).resize(function(){
+							resize_dom();
+						});
+						// 添加目录按钮动作
+						$("#toc-box .menu").click(function(){
+							$("#toc").slideToggle();
+						});
+						$("#toc a").click(function(){
+							$("#toc").hide();
+						});
+					}
+				});
+			});
+		</script>
+		<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+		<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+		<!--[if lt IE 9]>
+			<script src="http://cdn.bootcss.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+			<script src="http://cdn.bootcss.com/respond.js/1.4.2/respond.min.js"></script>
+		<![endif]-->
+	</head>
+	<body>
+		<div id="header">
+			<h1><a href="index.html">Wiki in box</a></h1>
+		</div> <!-- #header End -->
+		<div id="main" class="container">
+			<div class="row">
+				<div class="col-md-8 col-md-offset-2">
+					<div id="content">
+						Loading……
+					</div>
+				</div>
+			</div>
+		</div><!-- #content End -->
+		<div id="footer">
+			Power by <a href="https://github.com/dmscode/Wiki-in-box">Wiki in box</a>
+		</div> <!-- #footer End -->
+		<div style="display:none">
+			<canvas id="line_num_canvas"></canvas>
+		</div>
+		<script src="files/js/bootstrap.min.js"></script>
+	</body>
+</html>

@@ -19,6 +19,13 @@
 
      执行 protoc -I=D:\ --javanano_out=E:\ D:\message.proto 可将proto生产java文件
 
+* 简书博客地址 (http://www.jianshu.com/)
+* java类搜索地址 (http://www.javased.com/?action=example-search)
+* 加快apk的构建速度，如何把编译时间从130秒降到17秒 (http://www.jianshu.com/p/53923d8f241c)
+* git reset revert 回退回滚取消提交返回上一版本  区别 (http://yijiebuyi.com/blog/8f985d539566d0bf3b804df6be4e0c90.html)
+*
+
+
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

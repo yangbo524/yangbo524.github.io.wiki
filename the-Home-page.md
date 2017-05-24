@@ -23,9 +23,21 @@
 * java类搜索地址 (http://www.javased.com/?action=example-search)
 * 加快apk的构建速度，如何把编译时间从130秒降到17秒 (http://www.jianshu.com/p/53923d8f241c)
 * git reset revert 回退回滚取消提交返回上一版本  区别 (http://yijiebuyi.com/blog/8f985d539566d0bf3b804df6be4e0c90.html)
-*
-
-
+* 三石的博客 (http://blog.csdn.net/lanxingfeifei/article/list/1)
+* Android应用开发编译框架流程与IDE及Gradle概要 (http://blog.csdn.net/yanbober/article/details/49408489/)
+* 自定义Gradle 插件 Debug调试  (http://www.voidcn.com/blog/ceabie/article/p-6401477.html)
+* Markdown 语法 (http://yijiebuyi.com/blog/13e48c8ddb2af014d2d2885a4418c4b7.html)
+* 在Android项目中使用 Protocol Buffers (http://www.jianshu.com/p/e8712962f0e9)
+* apktool 安装 (https://ibotpeaches.github.io/Apktool/)
+* android build 资源下载 (http://mirrors.neusoft.edu.cn/android/repository/)
+* android 开发使用工具 (http://www.androiddevtools.cn/)
+* android 技术周报(http://www.androidweekly.cn/tag/androiddevweekly/)
+* 利用AspectJ实现Android端非侵入式埋点 (http://blog.csdn.net/cmder1000/article/details/70193988)
+* Android AOP之字节码插桩 采用ASM库处理(http://www.jianshu.com/p/c202853059b4)
+* 使用AspectJ在Android中实现Aop  实现hugo日志输出(http://blog.csdn.net/crazy__chen/article/details/52014672)
+* HermesEventBus 饿了么开源的Android跨进程事件分发框架 (http://lrd.ele.me/2016/07/13/HermesEventBus-%E4%B8%80%E7%A7%8D%E6%96%B0%E7%9A%84Android%E8%B7%A8%E8%BF%9B%E7%A8%8B%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91%E6%A1%86%E6%9E%B6/)
+* Retrofit网络请求库 简解(http://www.jianshu.com/p/63723f593695)
+* Protobuffer和json深度对比 (http://cxshun.iteye.com/blog/1974498)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

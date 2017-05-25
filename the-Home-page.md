@@ -38,6 +38,19 @@
 * HermesEventBus 饿了么开源的Android跨进程事件分发框架 (http://lrd.ele.me/2016/07/13/HermesEventBus-%E4%B8%80%E7%A7%8D%E6%96%B0%E7%9A%84Android%E8%B7%A8%E8%BF%9B%E7%A8%8B%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91%E6%A1%86%E6%9E%B6/)
 * Retrofit网络请求库 简解(http://www.jianshu.com/p/63723f593695)
 * Protobuffer和json深度对比 (http://cxshun.iteye.com/blog/1974498)
+* 在Android Studio配置google protobuf (http://www.cnblogs.com/angrycode/p/6238058.html)
+* 【Android Studio】入门系列6.1.打包 - 详解build.gradle (http://www.jianshu.com/p/7e3a69dbd20e)
+* APK瘦身记，如何实现高达53%的压缩效果(http://www.th7.cn/Program/Android/201607/902234.shtml)
+* 基于Facebook Buck改造Android构建系统之初体验 (http://www.jianshu.com/p/1e990aac7836)
+* maven repository maven仓库地址(http://mvnrepository.com/tags/maven)
+* 加快androidStudio gradle 构建(http://blog.isming.me/2015/03/18/android-build-speed-up/)
+* 安卓AOP三剑客:APT,AspectJ,Javassist (http://www.jianshu.com/p/dca3e2c8608a?from=timeline)
+* 如何用Android Studio查看build.gradle源码 (http://www.cnblogs.com/dasusu/p/6650782.html?utm_source=tuicool&utm_medium=referral)
+* 1.2.32 fastjson 与 realm 同样使用了apt注解处理
+* android-apt 官方已不再维护(http://www.jianshu.com/p/2494825183c5)
+  > AndroidGradle 插件2.2 Android Gradle 插件提供了名为 annotationProcessor 的功能来完全代替 android-apt
+* 利用jekins 自动打包 包含多渠道(http://blog.csdn.net/mabeijianxi/article/details/52680283)
+
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

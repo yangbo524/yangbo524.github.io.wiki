@@ -50,6 +50,9 @@
 * android-apt 官方已不再维护(http://www.jianshu.com/p/2494825183c5)
   > AndroidGradle 插件2.2 Android Gradle 插件提供了名为 annotationProcessor 的功能来完全代替 android-apt
 * 利用jekins 自动打包 包含多渠道(http://blog.csdn.net/mabeijianxi/article/details/52680283)
+* 利用APT实现Android编译时注解 (http://blog.csdn.net/mcryeasy/article/details/52740041)
+* cordova 架构原理(http://blog.csdn.net/lifeshow/article/details/51028948)
+* Android应用apk文件二次打包步骤(http://www.jianshu.com/p/6bcc42542997)
 
 ###### 技术支持：
 

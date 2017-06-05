@@ -53,7 +53,8 @@
 * 利用APT实现Android编译时注解 (http://blog.csdn.net/mcryeasy/article/details/52740041)
 * cordova 架构原理(http://blog.csdn.net/lifeshow/article/details/51028948)
 * Android应用apk文件二次打包步骤(http://www.jianshu.com/p/6bcc42542997)
-
+* 用两张图告诉你，为什么你的App会卡顿(https://my.oschina.net/coorchice/blog/907697)
+* 通过自定义Gradle插件修改编译后的class文件(http://www.jianshu.com/p/417589a561da)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

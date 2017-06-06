@@ -20,6 +20,9 @@
      执行 protoc -I=D:\ --javanano_out=E:\ D:\message.proto 可将proto生产java文件
 
 * 简书博客地址 (http://www.jianshu.com/)
+* 简书 huachao1001 博客(http://www.jianshu.com/u/0a7e42698e4b )
+* 极客头条(http://geek.csdn.net/mobile)
+* 移动周刊(http://geek.csdn.net/news/detail/195749)
 * java类搜索地址 (http://www.javased.com/?action=example-search)
 * 加快apk的构建速度，如何把编译时间从130秒降到17秒 (http://www.jianshu.com/p/53923d8f241c)
 * git reset revert 回退回滚取消提交返回上一版本  区别 (http://yijiebuyi.com/blog/8f985d539566d0bf3b804df6be4e0c90.html)
@@ -41,6 +44,7 @@
 * 在Android Studio配置google protobuf (http://www.cnblogs.com/angrycode/p/6238058.html)
 * 【Android Studio】入门系列6.1.打包 - 详解build.gradle (http://www.jianshu.com/p/7e3a69dbd20e)
 * APK瘦身记，如何实现高达53%的压缩效果(http://www.th7.cn/Program/Android/201607/902234.shtml)
+* 头条APK瘦身之路 (https://techblog.toutiao.com/2017/05/16/apk/)
 * 基于Facebook Buck改造Android构建系统之初体验 (http://www.jianshu.com/p/1e990aac7836)
 * maven repository maven仓库地址(http://mvnrepository.com/tags/maven)
 * 加快androidStudio gradle 构建(http://blog.isming.me/2015/03/18/android-build-speed-up/)
@@ -55,6 +59,13 @@
 * Android应用apk文件二次打包步骤(http://www.jianshu.com/p/6bcc42542997)
 * 用两张图告诉你，为什么你的App会卡顿(https://my.oschina.net/coorchice/blog/907697)
 * 通过自定义Gradle插件修改编译后的class文件(http://www.jianshu.com/p/417589a561da)
+* JVM理解其实并不难(http://www.jianshu.com/p/864fc0a49bbb)
+* 简单明了，彻底地理解Binder(http://www.jianshu.com/p/04a034cbbc27)
+* Android APK 安装过程详解(https://mp.weixin.qq.com/s/37wjSQs1HWVfX0xL27NjBg)
+* android大牛开发工具支持(http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2017/0526/7973.html)
+* Android开源库V - Layout：淘宝、天猫都在用的UI框架(http://blog.csdn.net/carson_ho/article/details/71077193) (https://github.com/yangbo524/vlayout)
+* Android 新一代多渠道打包神器(https://www.qcloud.com/community/article/146038)
+* Android 减包 － 减少APK大小(https://mp.weixin.qq.com/s/u7qZp7ifUZoty8d8McH5QA)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

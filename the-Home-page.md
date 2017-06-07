@@ -66,6 +66,10 @@
 * Android开源库V - Layout：淘宝、天猫都在用的UI框架(http://blog.csdn.net/carson_ho/article/details/71077193) (https://github.com/yangbo524/vlayout)
 * Android 新一代多渠道打包神器(https://www.qcloud.com/community/article/146038)
 * Android 减包 － 减少APK大小(https://mp.weixin.qq.com/s/u7qZp7ifUZoty8d8McH5QA)
+* 美团点评技术团队(http://tech.meituan.com/)
+* 浅谈Android自定义Lint规则的实现 (http://www.tuicool.com/articles/nY3Ary)
+* Multidex加载三部曲(http://www.jianshu.com/p/e164ee033928)
+* 双十二技术哥 (http://www.jianshu.com/u/fdb392adfbed)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

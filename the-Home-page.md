@@ -70,6 +70,7 @@
 * 浅谈Android自定义Lint规则的实现 (http://www.tuicool.com/articles/nY3Ary)
 * Multidex加载三部曲(http://www.jianshu.com/p/e164ee033928)
 * 双十二技术哥 (http://www.jianshu.com/u/fdb392adfbed)
+* ubuntu 官网(http://cn.ubuntu.com/?_ga=1.127623629.1589445120.1465646782)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

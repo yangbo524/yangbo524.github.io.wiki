@@ -71,6 +71,13 @@
 * Multidex加载三部曲(http://www.jianshu.com/p/e164ee033928)
 * 双十二技术哥 (http://www.jianshu.com/u/fdb392adfbed)
 * ubuntu 官网(http://cn.ubuntu.com/?_ga=1.127623629.1589445120.1465646782)
+* 真正从零开始，TensorFlow详细安装入门图文教程(https://www.leiphone.com/news/201606/ORlQ7uK3TIW8xVGF.html)
+* 机器语言博客TensorFlow(http://blog.sina.com.cn/u/1682287953)
+* 小米开发平台(https://my.oschina.net/u/3168816/blog)
+* MNIST 机器学习入门（TensorFlow）(https://my.oschina.net/chkui/blog/888346)
+* ASM byteCode Plugin 地址 (https://plugins.jetbrains.com/plugin/5918-asm-bytecode-outline)
+* ASM Opcodes 定义(http://cooldatabase.iteye.com/blog/637797)
+
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

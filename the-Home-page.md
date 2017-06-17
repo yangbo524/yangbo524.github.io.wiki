@@ -78,6 +78,7 @@
 * ASM byteCode Plugin 地址 (https://plugins.jetbrains.com/plugin/5918-asm-bytecode-outline)
 * ASM Opcodes 定义(http://cooldatabase.iteye.com/blog/637797)
 * 云栖社区 (https://yq.aliyun.com/)
+* atlas docs (http://atlas.taobao.org/docs/)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

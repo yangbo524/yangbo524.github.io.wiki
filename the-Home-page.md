@@ -78,6 +78,11 @@
 * ASM byteCode Plugin 地址 (https://plugins.jetbrains.com/plugin/5918-asm-bytecode-outline)
 * ASM Opcodes 定义(http://cooldatabase.iteye.com/blog/637797)
 * 云栖社区 (https://yq.aliyun.com/)
+* 腾讯github(https://github.com/Tencent)
+* 阿里github(https://github.com/alibaba/)
+* zip格式介绍(http://blog.csdn.net/a200710716/article/details/51644421)
+* AndroidGradle 文档翻译(https://github.com/rujews/android-tech-docs/tree/master/new-build-system/user-guide)
+* Gradle配置最佳实践(http://blog.csdn.net/maxtung14/article/details/53288846?utm_source=itdadao&utm_medium=referral)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

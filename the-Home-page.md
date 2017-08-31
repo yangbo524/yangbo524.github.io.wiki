@@ -87,6 +87,8 @@
 * Android 开源组件和第三方库汇总(http://www.jianshu.com/p/634f18d74ab0)
 * Android 知识体系(http://liuwangshu.cn/system/)
 * Tencent/VasSonic 轻量级Hybird框架 (https://github.com/Tencent/VasSonic/tree/master)
+* Weishu's Notes (阿里大牛notes http://weishu.me/)
+* HTTPS研究(http://www.jianshu.com/p/15703d8c34e9,http://www.jianshu.com/p/a766bbf31417)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

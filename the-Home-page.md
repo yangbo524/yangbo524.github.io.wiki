@@ -51,8 +51,7 @@
 * 安卓AOP三剑客:APT,AspectJ,Javassist (http://www.jianshu.com/p/dca3e2c8608a?from=timeline)
 * 如何用Android Studio查看build.gradle源码 (http://www.cnblogs.com/dasusu/p/6650782.html?utm_source=tuicool&utm_medium=referral)
 * 1.2.32 fastjson 与 realm 同样使用了apt注解处理
-* android-apt 官方已不再维护(http://www.jianshu.com/p/2494825183c5)
-  > AndroidGradle 插件2.2 Android Gradle 插件提供了名为 annotationProcessor 的功能来完全代替 android-apt
+* android-apt 官方已不再维护(http://www.jianshu.com/p/2494825183c5)AndroidGradle 插件2.2 Android Gradle 插件提供了名为 annotationProcessor 功能来完全代替 android-apt
 * 利用jekins 自动打包 包含多渠道(http://blog.csdn.net/mabeijianxi/article/details/52680283)
 * 利用APT实现Android编译时注解 (http://blog.csdn.net/mcryeasy/article/details/52740041)
 * cordova 架构原理(http://blog.csdn.net/lifeshow/article/details/51028948)

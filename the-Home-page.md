@@ -92,7 +92,8 @@
 * mac 上使用跳板机的端口转发 访问外网服务器 (http://www.jianshu.com/p/acb767822789)
 * 搞定讨厌的.DS_store(http://www.ituring.com.cn/article/128651)
 * alibaba java开发规约插件 (https://github.com/alibaba/p3c)
-
+* alibaba LuaViewSDK 强大轻巧灵活的客户端动态化解决方案(https://github.com/alibaba/LuaViewSDK)
+* QTAF 腾讯跨平台自动化测试工具(https://github.com/Tencent/QTAF)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

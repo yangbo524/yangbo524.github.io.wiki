@@ -94,6 +94,16 @@
 * alibaba java开发规约插件 (https://github.com/alibaba/p3c)
 * alibaba LuaViewSDK 强大轻巧灵活的客户端动态化解决方案(https://github.com/alibaba/LuaViewSDK)
 * QTAF 腾讯跨平台自动化测试工具(https://github.com/Tencent/QTAF)
+* 亚马逊服务器创建linux服务器(https://jingyan.baidu.com/article/e4511cf37680c72b845eaf1e.html)
+* Linux下vsftpd安装以及配置FTP虚拟用户实践(http://os.51cto.com/art/201508/489349.htm)
+* centos安装nginx 报错：cp: `conf/koi-win' and `/usr/local/nginx/conf/koi-win' are the same file(http://blog.csdn.net/loseleo/article/details/45742237)
+* linux环境下安装nginx教程(https://jingyan.baidu.com/album/1974b2898f5eadf4b1f774de.html?picindex=5)
+* AWS EC2搭建web服务器(LNMP)(http://www.jianshu.com/p/a43c3e0f0127)
+* AWS EC2设置安全组开放端口(https://jingyan.baidu.com/article/aa6a2c14e8b5080d4c19c4e1.html)
+* Linux下使用Nexus搭建Maven私服(http://www.linuxidc.com/Linux/2016-08/134617.htm)
+* centos nginx和tomcat 通过反向代理生成想要的nexus网址(http://www.it165.net/admin/html/201409/3700.html)
+* Linux下安装Jenkins (https://jingyan.baidu.com/article/36d6ed1f6928b51bcf4883ee.html)
+* Phabricator code review facebook路径(https://github.com/phacility),(https://secure.phabricator.com/source/phabricator/browse/master/scripts/install/install_rhel-derivs.sh)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

@@ -104,6 +104,7 @@
 * centos nginx和tomcat 通过反向代理生成想要的nexus网址(http://www.it165.net/admin/html/201409/3700.html)
 * Linux下安装Jenkins (https://jingyan.baidu.com/article/36d6ed1f6928b51bcf4883ee.html)
 * Phabricator code review facebook路径(https://github.com/phacility),(https://secure.phabricator.com/source/phabricator/browse/master/scripts/install/install_rhel-derivs.sh)
+* Intellij的PSI Viewer工具(http://blog.iderzheng.com/psi-viewer-in-intellij/)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

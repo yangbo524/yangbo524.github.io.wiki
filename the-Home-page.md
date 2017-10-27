@@ -105,8 +105,12 @@
 * Linux下安装Jenkins (https://jingyan.baidu.com/article/36d6ed1f6928b51bcf4883ee.html)
 * Phabricator code review facebook路径(https://github.com/phacility),(https://secure.phabricator.com/source/phabricator/browse/master/scripts/install/install_rhel-derivs.sh)
 * Intellij的PSI Viewer工具(http://blog.iderzheng.com/psi-viewer-in-intellij/)
+* 如何在 Windows 上通过 Kitematic 使用 Docker(http://www.linuxidc.com/Linux/2015-09/122601.htm)
 * 连接到AWS实例(http://blog.csdn.net/topbean/article/details/46455185)
-* Mac OS X 安装 Docker(https://github.com/widuu/chinese_docker/blob/master/installation/mac.md)
+* Mac OS X 安装 Docker
+(https://github.com/widuu/chinese_docker/blob/master/installation/mac.md)
+* gerrit使用总结
+(http://blog.csdn.net/benkaoya/article/details/8680886)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

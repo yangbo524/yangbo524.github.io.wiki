@@ -110,6 +110,12 @@
 * Python (Win)readline和tab补全的安装(http://blog.csdn.net/hx7013/article/details/63871940)
 * CI持续集成系统环境--Gitlab+Gerrit+Jenkins完整对接(https://www.bbsmax.com/A/q4zVWlaxJK/)
 * Android博客周刊专题之＃插件化开发＃(http://www.androidblog.cn/index.php/Index/detail/id/16)
+* Mac OS X 安装 Docker
+(https://github.com/widuu/chinese_docker/blob/master/installation/mac.md)
+* gerrit使用总结
+(http://blog.csdn.net/benkaoya/article/details/8680886)
+* mac安装brew 软件包管理工具Homebrew(http://blog.csdn.net/aaawqqq/article/details/44088141)
+* Linux入门教程(http://www.92csz.com/study/linux/)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

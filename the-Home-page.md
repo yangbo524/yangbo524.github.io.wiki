@@ -114,6 +114,7 @@
 * mac安装brew 软件包管理工具Homebrew(http://blog.csdn.net/aaawqqq/article/details/44088141)
 * Linux入门教程(http://www.92csz.com/study/linux/)
 * Android官方技术文档翻译——Gradle 插件用户指南（7） (http://blog.csdn.net/maosidiaoxian/article/details/42417779)
+* Java思维导图(https://mp.weixin.qq.com/s?__biz=MzI2OTQ4OTQ1NQ==&mid=2247483823&idx=1&sn=4588a874055e8ca54f2bbe1ede12cff4&chksm=eadec5efdda94cf902eb12624e0b2fec81e1232e1c93c5a5ef2dc54b1a66b106f9b46e024b80#rd)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

@@ -118,6 +118,7 @@
 * mac 开发工具系列（https://www.jianshu.com/p/ce3742275279）
 * 新瓶旧酒）谷歌官方MVP项目学习--浅入源码 (https://juejin.im/entry/59cf2e3bf265da066d336d25)
 * kotlin教程(https://www.yiibai.com/kotlin/)
+* 自定义一个List排序规则，然后对另一个List按照该规则排序(https://blog.csdn.net/u012854870/article/details/78052159)
 ###### 技术支持：
 
 * [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.

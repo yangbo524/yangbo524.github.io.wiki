@@ -120,6 +120,17 @@
 * kotlin教程(https://www.yiibai.com/kotlin/)
 * 自定义一个List排序规则，然后对另一个List按照该规则排序(https://blog.csdn.net/u012854870/article/details/78052159)
 * android 多aar上传私人maven服务器(https://www.colabug.com/1865687.html)
+* springboot maven 多模块引用不到依赖的类(http://www.lizhe.name/node/237)
+* Maven中classifier 多包处理引用(https://blog.csdn.net/qiumengchen12/article/details/71688395)
+
+####
+外部依赖
+通常用group:name:version:classifier@ext的形式表示。其中group通常用包名，name表示实际的名字，version表示版本，classifier在Android中是ProductFlavor和BuildType的组合（后面会介绍），ext则表示扩展名。
+~~~java
+compile "org.gradle.test.classifiers:service:1.0:jdk15@jar"
+
+compile group: 'org.gradle.test.classifiers', name: 'service', version: '1.0', classifier: 'jdk15'
+~~~
 
 
 =====后端开发============

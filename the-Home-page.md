@@ -122,7 +122,7 @@
 * android 多aar上传私人maven服务器(https://www.colabug.com/1865687.html)
 * springboot maven 多模块引用不到依赖的类(http://www.lizhe.name/node/237)
 * Maven中classifier 多包处理引用(https://blog.csdn.net/qiumengchen12/article/details/71688395)
-
+* Gradle Android Plugin 中文手册(https://chaosleong.gitbooks.io/gradle-for-android/content/introduction/)
 ####
 外部依赖
 通常用group:name:version:classifier@ext的形式表示。其中group通常用包名，name表示实际的名字，version表示版本，classifier在Android中是ProductFlavor和BuildType的组合（后面会介绍），ext则表示扩展名。

@@ -133,7 +133,8 @@
 * android tensorflow lean (http://wossoneri.github.io/2017/12/12/[Tensorflow]Train-model-with-SSD-MobileNet/)
 * 神经网络的直观解释(http://www.hackcv.com/index.php/archives/104/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
 * 3D可视化卷积层，池化层(http://scs.ryerson.ca/~aharley/vis/conv/)
-* android视频压缩处理(https://github.com/mabeijianxi/small-video-record)
+* android视频秒拍录制、压缩处理(https://github.com/mabeijianxi/small-video-record)
+* android本地视频压缩上传(https://www.jianshu.com/p/4f82b058c8ec)
 
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)

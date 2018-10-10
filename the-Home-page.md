@@ -126,13 +126,14 @@
 * Android源代码(https://android.googlesource.com/)
 * (grade tools 源码)(https://android.googlesource.com/platform/tools/)
 * gitlab project项目迁移(https://blog.csdn.net/lcyaiym/article/details/77678467)
+* Charles 在线破解工具(https://www.zzzmode.com/mytools/charles/)
 * tensorflow 几个android demo源码环境搭建(https://blog.csdn.net/cxq234843654/article/details/70861155)
 * tensor flow在mac下的编译与安装 (https://blog.csdn.net/muwesky/article/details/51603874)
 * 使用自己的数据集进行一次完整的TensorFlow训练 (https://zhuanlan.zhihu.com/p/32490882)
 * android tensorflow lean (http://wossoneri.github.io/2017/12/12/[Tensorflow]Train-model-with-SSD-MobileNet/)
 * 神经网络的直观解释(http://www.hackcv.com/index.php/archives/104/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
 * 3D可视化卷积层，池化层(http://scs.ryerson.ca/~aharley/vis/conv/)
-
+* android视频压缩处理(https://github.com/mabeijianxi/small-video-record)
 
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)

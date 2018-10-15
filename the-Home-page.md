@@ -135,7 +135,7 @@
 * 3D可视化卷积层，池化层(http://scs.ryerson.ca/~aharley/vis/conv/)
 * android视频秒拍录制、压缩处理(https://github.com/mabeijianxi/small-video-record)
 * android本地视频压缩上传(https://www.jianshu.com/p/4f82b058c8ec)
-
+* idea激活码生成器(http://idea.lanyus.com/)
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)
 * TensorFlow学习笔记（三）模型的基本步骤(https://blog.csdn.net/qq_36330643/article/details/75331435)
@@ -192,7 +192,7 @@
 * Tensorflow深度学习之二十三：图像风格迁移 VGG19模型(https://blog.csdn.net/davincil/article/details/79095139)
 
 
-* 
+*
 * keras系列 Sequential与Model模型、keras基本结构功能（一）(https://blog.csdn.net/sinat_26917383/article/details/72857454)
 * keras系列 Application中五款已训练模型、VGG16框架（Sequential式、Model式）解读（二）(https://blog.csdn.net/sinat_26917383/article/details/72859145)
 * keras系列图像多分类训练与利用bottleneck features进行微调（三）(https://blog.csdn.net/sinat_26917383/article/details/72861152)

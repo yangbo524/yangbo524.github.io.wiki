@@ -143,6 +143,8 @@
 * 神测埋码处理(https://sensorsdata.cn/manual/sdk_manual.html)
 * 史上最全的Android studio 的快捷键 MAC 和Win版本(https://blog.csdn.net/zq019/article/details/54618185)
 * Mac搭建sublimeText Nodejs环境(https://www.jianshu.com/p/032a9867b3cb)
+* Navicat连接MySQL，出现2059 - authentication plugin 'caching_sha2_password'的解决方案(http://www.cnblogs.com/PatrickLiu/p/9626558.html)
+* 构建v8 engine指南(https://cstsinghua.github.io/2018/04/04/%E6%9E%84%E5%BB%BAv8%20engine%E6%8C%87%E5%8D%97/)
 
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)

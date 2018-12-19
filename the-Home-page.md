@@ -148,6 +148,8 @@
 * hostus搭建vpn(http://xeworld.com/post/setup-shadowsocks-vpn/)
 * 搭建梯子(https://www.banpie.info/shadowsocks-pac-gfw/)
 * Centos7 && shadowsocks-manager 安装(https://www.smwenku.com/a/5b99e4ba2b71773ebacda2ff/zh-cn/)
+* shadowsocks-manager一键安装脚本(https://la4ji.blogspot.com/2017/08/shadowsocks-manager.html)
+* CentOS下shadowsocks-libev一键安装脚本(https://teddysun.com/357.html)
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)
 * TensorFlow学习笔记（三）模型的基本步骤(https://blog.csdn.net/qq_36330643/article/details/75331435)

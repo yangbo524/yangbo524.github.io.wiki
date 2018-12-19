@@ -145,7 +145,9 @@
 * Mac搭建sublimeText Nodejs环境(https://www.jianshu.com/p/032a9867b3cb)
 * Navicat连接MySQL，出现2059 - authentication plugin 'caching_sha2_password'的解决方案(http://www.cnblogs.com/PatrickLiu/p/9626558.html)
 * 构建v8 engine指南(https://cstsinghua.github.io/2018/04/04/%E6%9E%84%E5%BB%BAv8%20engine%E6%8C%87%E5%8D%97/)
-
+* hostus搭建vpn(http://xeworld.com/post/setup-shadowsocks-vpn/)
+* 搭建梯子(https://www.banpie.info/shadowsocks-pac-gfw/)
+* Centos7 && shadowsocks-manager 安装(https://www.smwenku.com/a/5b99e4ba2b71773ebacda2ff/zh-cn/)
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)
 * TensorFlow学习笔记（三）模型的基本步骤(https://blog.csdn.net/qq_36330643/article/details/75331435)

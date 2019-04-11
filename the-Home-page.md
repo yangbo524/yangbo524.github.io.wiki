@@ -151,7 +151,9 @@
 * shadowsocks-manager一键安装脚本(https://la4ji.blogspot.com/2017/08/shadowsocks-manager.html)
 * CentOS下shadowsocks-libev一键安装脚本(https://teddysun.com/357.html)
 * 使用LVS实现负载均衡原理及安装配置详解(https://www.cnblogs.com/liwei0526vip/p/6370103.html)
-
+* lvs+nginx负载均衡(https://www.cnblogs.com/arjenlee/p/9262737.html#auto_id_8)
+* 百度智能小程序(https://github.com/swan-team)
+* 专注分享 Android开发 干货(https://blog.csdn.net/carson_ho)
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)
 * TensorFlow学习笔记（三）模型的基本步骤(https://blog.csdn.net/qq_36330643/article/details/75331435)
@@ -232,8 +234,7 @@ compile group: 'org.gradle.test.classifiers', name: 'service', version: '1.0', c
 * spring boot 实战（干货）（https://blog.csdn.net/qq_27384769/article/details/79439844）
 
 
-###### 技术支持：
+========工具========
+* git命令大全
 
-* [marked.js](https://github.com/chjj/marked) by [Christopher Jeffrey (JJ)](https://github.com/chjj) 这是一个很不错的 Markdown 转化 Html 的工具，JavaScript 书写， Node.js 和本地都可以使用.
-* [highlight.js](https://github.com/isagalaev/highlight.js) by [Ivan Sagalaev](https://github.com/isagalaev) 一个真心好用的代码高亮工具，支持 118 种代码高亮。爽得一塌糊涂，记得去他的官网下载，我就是傻乎乎的在 Github 下载的，然后被坑的好爽……
-* [TOC.js](https://github.com/jgallen23/toc) by [Greg Allen](https://github.com/jgallen23) 生成页内标题目录的工具，自定义性很好，只是默认设置对中文……很不友好。不过改个设置就好。
+![Alt text](imgs/git_command.jpg)

@@ -237,4 +237,4 @@ compile group: 'org.gradle.test.classifiers', name: 'service', version: '1.0', c
 ========工具========
 * git命令大全
 
-![Alt text](imgs/git_command.jpg)
+![Alt text](/imgs/git_command.jpg)

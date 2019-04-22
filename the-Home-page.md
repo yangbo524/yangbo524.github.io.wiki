@@ -218,7 +218,7 @@
 * keras系列︱迁移学习：利用InceptionV3进行fine-tuning及预测、完美案例(五)(https://blog.csdn.net/sinat_26917383/article/details/72982230)
 * 【Keras】从两个实际任务掌握图像分类(https://www.cnblogs.com/skyfsm/p/8051705.html)
 * 大白话讲解BP算法(https://blog.csdn.net/zhaomengszu/article/details/77834845)
-
+* goland激活码(http://idea.lanyus.com/)
 ####
 外部依赖
 通常用group:name:version:classifier@ext的形式表示。其中group通常用包名，name表示实际的名字，version表示版本，classifier在Android中是ProductFlavor和BuildType的组合（后面会介绍），ext则表示扩展名。

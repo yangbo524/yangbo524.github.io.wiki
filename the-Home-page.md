@@ -154,6 +154,8 @@
 * lvs+nginx负载均衡(https://www.cnblogs.com/arjenlee/p/9262737.html#auto_id_8)
 * 百度智能小程序(https://github.com/swan-team)
 * 专注分享 Android开发 干货(https://blog.csdn.net/carson_ho)
+* 关于Jvm知识看这一篇就够了(https://zhuanlan.zhihu.com/p/34426768)
+
 * TensorFlow学习笔记（一）安装、配置、基本用法(https://blog.csdn.net/qq_36330643/article/details/74998274)
 * TensorFlow学习笔记（二）MNIST入门(https://blog.csdn.net/qq_36330643/article/details/75094424)
 * TensorFlow学习笔记（三）模型的基本步骤(https://blog.csdn.net/qq_36330643/article/details/75331435)

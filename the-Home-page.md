@@ -155,6 +155,8 @@
 * [阿里开源 轻量级深度学习端侧推理引擎 MNN](https://github.com/alibaba/MNN)
 * [老罗的Android之旅(总结)](https://www.kancloud.cn/alex_wsc/androids/472142)
 * [8种减肥法，让你的APP快速瘦身30%](https://www.easemob.com/news/3021)
+* [QMUI Android 致力于提高项目 UI 开发效率的解决方案](https://qmuiteam.com/android)
+
 * [TensorFlow学习笔记（一）安装、配置、基本用法](https://blog.csdn.net/qq_36330643/article/details/74998274)
 * [TensorFlow学习笔记（二）MNIST入门](https://blog.csdn.net/qq_36330643/article/details/75094424)
 * [TensorFlow学习笔记（三）模型的基本步骤](https://blog.csdn.net/qq_36330643/article/details/75331435)

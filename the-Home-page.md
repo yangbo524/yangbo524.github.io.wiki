@@ -157,7 +157,7 @@
 * [8种减肥法，让你的APP快速瘦身30%](https://www.easemob.com/news/3021)
 * [QMUI Android 致力于提高项目 UI 开发效率的解决方案](https://qmuiteam.com/android)
 * [史上最简单的Spring Cloud教程源码](https://github.com/forezp/SpringCloudLearning)
-
+* [ZBLibrary-Android快速开发框架](https://github.com/TommyLemon/Android-ZBLibrary)
 
 * [TensorFlow学习笔记（一）安装、配置、基本用法](https://blog.csdn.net/qq_36330643/article/details/74998274)
 * [TensorFlow学习笔记（二）MNIST入门](https://blog.csdn.net/qq_36330643/article/details/75094424)

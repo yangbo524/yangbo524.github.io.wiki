@@ -147,6 +147,7 @@
 * [Centos7 && shadowsocks-manager 安装](https://www.smwenku.com/a/5b99e4ba2b71773ebacda2ff/zh-cn/)
 * [shadowsocks-manager一键安装脚本](https://la4ji.blogspot.com/2017/08/shadowsocks-manager.html)
 * [CentOS下shadowsocks-libev一键安装脚本](https://teddysun.com/357.html)
+* [ss-manager多用户管理，ss-libev版](https://blog.csdn.net/weixin_33694620/article/details/87531342)
 * [使用LVS实现负载均衡原理及安装配置详解](https://www.cnblogs.com/liwei0526vip/p/6370103.html)
 * [lvs+nginx负载均衡](https://www.cnblogs.com/arjenlee/p/9262737.html#auto_id_8)
 * [百度智能小程序](https://github.com/swan-team)
@@ -162,6 +163,8 @@
 * [flutter_boost 新一代Flutter-Native混合解决方案](https://github.com/alibaba/flutter_boost)
 * [区块链技术指南](https://github.com/yeasy/blockchain_guide)
 * [choerodon 开源多云技术平台](http://choerodon.io/zh/)
+* [git单仓库多分支](https://blog.gitee.com/2019/04/25/gitee-branch/?utm_source=gitee-explore)
+
 
 * [TensorFlow学习笔记（一）安装、配置、基本用法](https://blog.csdn.net/qq_36330643/article/details/74998274)
 * [TensorFlow学习笔记（二）MNIST入门](https://blog.csdn.net/qq_36330643/article/details/75094424)

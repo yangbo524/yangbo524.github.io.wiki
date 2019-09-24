@@ -164,7 +164,10 @@
 * [区块链技术指南](https://github.com/yeasy/blockchain_guide)
 * [choerodon 开源多云技术平台](http://choerodon.io/zh/)
 * [git单仓库多分支](https://blog.gitee.com/2019/04/25/gitee-branch/?utm_source=gitee-explore)
-
+* [三方指纹登录](https://toutiao.io/posts/2pe37i/preview)
+* [闲鱼flutter混合工程持续集成的最佳实践](https://zhuanlan.zhihu.com/p/40528502)
+* [原生App项目集成flutter混合开发详细指南](https://juejin.im/post/5c6eba82518825626b76f0eb)
+* [研读Flutter——打包编译流程详解](https://www.jianshu.com/p/4e8ccb02e92d)
 
 * [TensorFlow学习笔记（一）安装、配置、基本用法](https://blog.csdn.net/qq_36330643/article/details/74998274)
 * [TensorFlow学习笔记（二）MNIST入门](https://blog.csdn.net/qq_36330643/article/details/75094424)
@@ -230,6 +233,9 @@
 * [【Keras】从两个实际任务掌握图像分类](https://www.cnblogs.com/skyfsm/p/8051705.html)
 * [大白话讲解BP算法](https://blog.csdn.net/zhaomengszu/article/details/77834845)
 * [goland激活码](http://idea.lanyus.com/)
+* [Layui前端控件 用自身模块规范编写的前端 UI 框架](https://www.layui.com/doc/)
+
+
 ####
 外部依赖
 通常用group:name:version:classifier@ext的形式表示。其中group通常用包名，name表示实际的名字，version表示版本，classifier在Android中是ProductFlavor和BuildType的组合（后面会介绍），ext则表示扩展名。
